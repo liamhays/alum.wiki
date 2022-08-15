@@ -28,6 +28,8 @@ The checksum simply adds the ASCII value of every character in the string togeth
 
 Finally, to assemble the command packet, append the header, packet data, and checksum together in that order. For a packet containing `IOPAR`, the final packet will be `\x00\x05IOPAR\x7b`.
 
+Often, a command packet is sent directly after a command. I have not given this combination a specific name, but it is used frequently.
+
 ## XModem transfers
 All versions of the XModem server can receive 128-byte and 1Kbyte XModem transfers, but only send 128-byte transfers.
 
